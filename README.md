@@ -1,4 +1,4 @@
-## Study Flow
+# Study Flow
 
 A web app for managing your ongoing studies and courses, with built-in Pomodoro sessions for focused learning.
 
